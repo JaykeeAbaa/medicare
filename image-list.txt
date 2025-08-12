@@ -1,0 +1,50 @@
+REQUIRED IMAGES FOR MEDICARE+ WEBSITE
+=====================================
+
+Create an "images" folder in your project directory and add these image files:
+
+LOGO (1 image):
+- logo.png (Company logo - 40x40px, transparent background recommended)
+
+HERO SECTION (3 images):
+- hero-doctor-1.jpg (Female doctor with stethoscope - 200x300px)
+- hero-doctor-2.jpg (Male doctor in white coat - 200x350px) 
+- hero-doctor-3.jpg (Senior medical professional - 200x300px)
+
+ABOUT SECTION (4 images):
+- about-hospital-lobby.jpg (Modern hospital lobby interior - 250x200px)
+- about-medical-equipment.jpg (Advanced medical equipment - 250x200px)
+- about-pharmacy.jpg (Modern pharmacy interior - 250x200px)
+- about-consultation-room.jpg (Medical consultation room - 250x200px)
+
+SPECIALTIES SECTION (3 images):
+- specialty-cardiology.jpg (Cardiology department/heart care - 400x300px)
+- specialty-pediatrics.jpg (Pediatrics department/children care - 400x300px)
+- specialty-orthopedics.jpg (Orthopedics department/bone care - 400x300px)
+
+VIDEO CONSULTATION SECTION (1 image):
+- video-consultation.jpg (Video consultation interface/telemedicine - 500x400px)
+
+DOCTORS SECTION (4 images):
+- doctor-john-smith.jpg (Male cardiologist headshot - 200x200px, circular crop)
+- doctor-sarah-johnson.jpg (Female pediatrician headshot - 200x200px, circular crop)
+- doctor-michael-brown.jpg (Male orthopedic surgeon headshot - 200x200px, circular crop)
+- doctor-emily-davis.jpg (Female dermatologist headshot - 200x200px, circular crop)
+
+MOBILE APP SECTION (1 image):
+- mobile-app-mockup.jpg (Smartphone showing medical app interface - 200x400px)
+
+TESTIMONIALS SECTION (3 images):
+- patient-jennifer-smith.jpg (Female patient headshot - 80x80px, circular crop)
+- patient-robert-johnson.jpg (Male patient headshot - 80x80px, circular crop)
+- patient-maria-garcia.jpg (Female patient headshot - 80x80px, circular crop)
+
+TOTAL: 20 images needed (including logo)
+
+NOTES:
+- All images should be high quality and professional
+- Use appropriate medical/healthcare themed photos
+- Ensure proper lighting and clear visibility
+- Patient photos should look friendly and trustworthy
+- Doctor photos should appear professional and confident
+- Facility photos should look modern and clean
